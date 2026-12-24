@@ -1,0 +1,7 @@
+Optimizer,Learning Rate,Batch Size,Epochs,Parameter Updates,Training Time (sec),Final Train Loss,Final Val Loss,Min Val Loss,Epoch of Min Val Loss,Epochs to 98% of Best Val Acc,Best Val Accuracy,Val Macro F1,"Stability (Std Val Loss, Last 10)"
+Batch GD,0.1,9163,50,50,6.0232,0.9484,1.0038,1.0038,50,46,0.684,0.5623,0.0271
+Stochastic GD,0.01,1,50,458150,68.57,0.1226,2.3257,0.7608,2,1,0.7817,0.7231,0.0997
+Mini-Batch GD,0.05,32,50,14350,7.1745,0.093,1.4567,0.7245,2,2,0.7904,0.7584,0.0322
+Momentum,0.05,32,50,14350,8.1127,0.092,1.4738,0.7301,2,1,0.7885,0.7506,0.0233
+RMSProp,0.001,32,50,14350,10.2133,0.0885,2.0619,0.7199,2,1,0.7897,0.7229,0.0614
+Adam,0.001,32,50,14350,13.1649,0.0914,1.4927,0.7216,2,1,0.7879,0.7513,0.0313
