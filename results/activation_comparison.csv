@@ -1,5 +1,0 @@
-Activation,Initialisation,Final Train Loss,Final Val Loss,Best Val Accuracy,Val Macro F1,Training Time (sec)
-sigmoid,xavier,0.4453,0.7268,0.8033,0.7935,6.3392
-tanh,xavier,0.0743,1.3876,0.8009,0.7551,5.7011
-relu,he,0.1076,1.4026,0.7904,0.7414,5.3658
-leaky_relu,he,0.1124,1.4152,0.7891,0.7385,5.9555
